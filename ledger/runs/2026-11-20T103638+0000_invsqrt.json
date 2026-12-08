@@ -1,0 +1,22 @@
+{
+  "salt": "45fe0d144d68ab9aa5853d1512867681",
+  "seconds": 27.756080139428377,
+  "error": null,
+  "result": {
+    "status": "PASS",
+    "score": 74383.7702551227,
+    "toffoli_equivalent": 1690.5402330709705,
+    "toffoli_count": 1450.938303970549,
+    "max_toffoli_count": 1548,
+    "t_count": 3.9999122922179757,
+    "rotation_count": 33.0,
+    "rotation_eps": 2.0054235961209344e-13,
+    "num_qubits": 44,
+    "reaction_depth": 1236,
+    "num_ops": 20578,
+    "verified_shots": 200540928,
+    "worst_error_over_tolerance": 0.9994556024791729,
+    "worst_x": 231,
+    "circuit_sha256": "ecf908fec987b61a9aee39ceba0d9082abf7236547997aebfde9018243773be5"
+  }
+}
